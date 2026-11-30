@@ -1,0 +1,89 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   MEALBRIDGE AI — DESIGN SYSTEM
+   ========================================= */
+
+@theme {
+  /* Primary brand colors */
+  --color-forest-950: #12372B;
+  --color-forest-900: #174734;
+  --color-forest-800: #205A42;
+  --color-forest-700: #287653;
+
+  /* Secondary brand colors */
+  --color-sage-100: #E8F0E9;
+  --color-sage-200: #D6E4D8;
+  --color-sage-300: #BDD3C2;
+
+  /* Accent colors */
+  --color-mint-400: #65B88A;
+  --color-mint-500: #42A574;
+
+  /* Neutral colors */
+  --color-surface: #FFFFFF;
+  --color-background: #F7F9F6;
+  --color-border: #E5EAE5;
+  --color-muted: #748078;
+  --color-heading: #192A21;
+  --color-body: #536158;
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+}
+
+/* =========================================
+   GLOBAL RESET
+   ========================================= */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background-color: var(--color-sage-200);
+    color: var(--color-forest-950);
+  }
+}
