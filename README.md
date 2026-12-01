@@ -10,6 +10,44 @@ The platform provides a centralised digital workflow for food donations, organis
 
 ---
 
+## Project Screenshots
+
+### Landing Page
+
+The public-facing website introduces the platform, its mission, and the food rescue process.
+
+![MealBridge AI Landing Page](docs/screenshots/landing-page-01.png)
+
+![MealBridge AI Landing Page - Section 2](docs/screenshots/landing-page-02.png)
+
+![MealBridge AI Landing Page - Section 3](docs/screenshots/landing-page-03.png)
+
+### Create Account
+
+Registration interface for users joining the MealBridge AI platform.
+
+![Create Account](docs/screenshots/create-account.png)
+
+### Donor Dashboard
+
+The donor interface for managing food donations and coordinating food redistribution.
+
+![Donor Dashboard](docs/screenshots/donor-dashboard.png)
+
+### Recipient Dashboard
+
+The recipient interface for discovering available food and managing donation requests and pickups.
+
+![Recipient Dashboard](docs/screenshots/recipient-dashboard.png)
+
+### Admin Dashboard
+
+The administration interface for managing users, organisations, and verification workflows.
+
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+---
+
 ## Project Overview
 
 Food waste and food insecurity are interconnected challenges. MealBridge AI aims to bridge this gap through technology by helping donors make surplus food available to recipient organisations.
@@ -73,7 +111,7 @@ These are planned capabilities and are not currently presented as fully implemen
 | Database Migrations | Alembic |
 | Authentication | JWT |
 | Password Security | Argon2 |
-| Database Hosting | Neon PostgreSQL (development setup) |
+| Database Hosting | Neon PostgreSQL |
 
 ---
 
@@ -112,6 +150,16 @@ MealBridge-AI/
 │   ├── package.json
 │   ├── vite.config.js
 │   └── .env.example
+│
+├── docs/
+│   └── screenshots/
+│       ├── landing-page-01.png
+│       ├── landing-page-02.png
+│       ├── landing-page-03.png
+│       ├── create-account.png
+│       ├── donor-dashboard.png
+│       ├── recipient-dashboard.png
+│       └── admin-dashboard.png
 │
 ├── .gitignore
 └── README.md
@@ -171,7 +219,7 @@ Apply database migrations:
 alembic -c backend/alembic.ini upgrade head
 ```
 
-Start the backend:
+Start the backend from the project root:
 
 ```bash
 python -m uvicorn app.main:app --app-dir backend --reload --reload-dir backend
@@ -257,9 +305,9 @@ After starting the backend, access:
 
 **Development Status: Active Prototype**
 
-The application includes the core donor, recipient, administrator, donation, pickup tracking, and notification workflows.
+The application includes the core donor, recipient, administrator, donation, pickup tracking, and notification modules.
 
-The project is still under development. Production deployment and complete end-to-end workflow validation remain pending.
+The project has been deployed to hosting infrastructure for deployment setup and validation. Complete production deployment verification and end-to-end workflow testing are still in progress.
 
 ---
 
@@ -268,7 +316,7 @@ The project is still under development. Production deployment and complete end-t
 - AI-assisted recipient matching is not yet implemented as a live matching engine.
 - Impact statistics and featured donation listings include illustrative demonstration data.
 - MealBridge Give is planned for a future release.
-- Production deployment and operational readiness are not yet established.
+- Complete production deployment and operational readiness are not yet established.
 - Food safety, regulatory compliance, and organisation verification require appropriate real-world processes; the platform does not independently certify food safety.
 
 ---
